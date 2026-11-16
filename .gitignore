@@ -8,8 +8,9 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
-dist
-dist-ssr
+# Para esta tarea, para que se vean los archivos de distribución, estos se incluyen en el repositorio, por lo que se excluyen de la lista de ignorados.
+# dist
+# dist-ssr
 *.local
 
 # Editor directories and files
