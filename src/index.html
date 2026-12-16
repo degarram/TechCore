@@ -185,17 +185,24 @@
               </button>
             </article>
 
-            <!-- Ilustración gráfica del producto (<figure> con <picture>) -->
+            <!-- Vídeo del producto destacado con imagen de póster -->
             <figure class="col-lg-6 text-center text-lg-end m-0">
-              <picture class="product-placeholder border rounded d-block">
-                <img
-                  src="img/Kingston_Fury_Impact.webp"
-                  class="img-fluid w-100 h-100 object-fit-contain"
-                  alt="Kingston Fury Impact DDR4"
+              <video
+                class="hero-video w-100 border rounded"
+                controls
+                playsinline
+                preload="metadata"
+                poster="media/img/Kingston_Fury_Impact.webp"
+                aria-label="Vídeo del producto Kingston Fury Impact"
+              >
+                <source
+                  src="media/video/Kingston_Fury_Impact.mp4"
+                  type="video/mp4"
                 />
-              </picture>
+                Tu navegador no puede reproducir este vídeo MP4.
+              </video>
               <figcaption class="visually-hidden">
-                Módulo de memoria RAM Kingston Fury Impact DDR4 SO-DIMM
+                Kingston Fury Impact SO-DIMM DDR4 3200MHz PC4-25600 32GB CL20
               </figcaption>
             </figure>
           </div>
@@ -229,10 +236,16 @@
               >
                 <figure class="mb-3">
                   <picture class="product-placeholder border rounded d-block">
+                    <source
+                      srcset="media/img/Kingston_Fury_Impact.webp"
+                      type="image/webp"
+                    />
                     <img
-                      src="img/Kingston_Fury_Impact.webp"
+                      src="media/img/Kingston_Fury_Impact.webp"
                       class="img-fluid w-100 h-100 object-fit-contain"
-                      alt="Kingston Fury Impact DDR4"
+                      alt="Módulo de memoria RAM Kingston Fury Impact DDR4 SO-DIMM"
+                      loading="lazy"
+                      decoding="async"
                     />
                   </picture>
                 </figure>
@@ -269,10 +282,16 @@
               >
                 <figure class="mb-3">
                   <picture class="product-placeholder border rounded d-block">
+                    <source
+                      srcset="media/img/AMD_Ryzen_7_7800X3D.webp"
+                      type="image/webp"
+                    />
                     <img
-                      src="img/AMD_Ryzen_7_7800X3D.webp"
+                      src="media/img/AMD_Ryzen_7_7800X3D.webp"
                       class="img-fluid w-100 h-100 object-fit-contain"
-                      alt="AMD Ryzen 7 7800X3D"
+                      alt="Procesador AMD Ryzen 7 7800X3D"
+                      loading="lazy"
+                      decoding="async"
                     />
                   </picture>
                 </figure>
@@ -310,10 +329,16 @@
               >
                 <figure class="mb-3">
                   <picture class="product-placeholder border rounded d-block">
+                    <source
+                      srcset="media/img/Logitech_G502_X.webp"
+                      type="image/webp"
+                    />
                     <img
-                      src="img/Logitech_G502_X.webp"
+                      src="media/img/Logitech_G502_X.webp"
                       class="img-fluid w-100 h-100 object-fit-contain"
-                      alt="Logitech G502 X"
+                      alt="Ratón gaming Logitech G502 X"
+                      loading="lazy"
+                      decoding="async"
                     />
                   </picture>
                 </figure>
@@ -351,10 +376,16 @@
               >
                 <figure class="mb-3">
                   <picture class="product-placeholder border rounded d-block">
+                    <source
+                      srcset="media/img/Samsung_Odyssey_G5_27in.webp"
+                      type="image/webp"
+                    />
                     <img
-                      src="img/Samsung_Odyssey_G5_27_pulgadas.webp"
+                      src="media/img/Samsung_Odyssey_G5_27in.webp"
                       class="img-fluid w-100 h-100 object-fit-contain"
-                      alt="Samsung Odyssey G5 27 pulgadas"
+                      alt="Monitor gaming curvo Samsung Odyssey G5 de 27 pulgadas"
+                      loading="lazy"
+                      decoding="async"
                     />
                   </picture>
                 </figure>
@@ -653,6 +684,27 @@
             </ul>
           </nav>
         </section>
+
+        <aside
+          class="background-audio-player"
+          aria-label="Controles de audio de fondo"
+        >
+          <p class="background-audio-player__label mb-1">
+            Audio de fondo: Sunday at Seven
+          </p>
+          <audio
+            class="background-audio-player__audio"
+            controls
+            autoplay
+            muted
+            loop
+            preload="auto"
+            aria-label="Audio de fondo Sunday at Seven; silenciado al iniciar"
+          >
+            <source src="media/audio/Sunday_at_Seven.mp3" type="audio/mpeg" />
+            Tu navegador no puede reproducir este audio MP3.
+          </audio>
+        </aside>
 
         <hr class="border-secondary opacity-25 my-4" />
 
