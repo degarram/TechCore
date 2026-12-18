@@ -28,8 +28,8 @@ mantengan su presentación 4:3.
 
 ## Comprobaciones entre navegadores y de contenido multimedia
 
-- [ ] Chrome: verifica que `<picture>` seleccione su fuente WebP; reproduce el
-  vídeo MP4 y el audio MP3; confirma que no haya errores en la consola ni
+- [ ] Chrome: verifica que `<picture>` seleccione WebP y tenga PNG como respaldo;
+  reproduce el vídeo MP4 o WebM y el audio MP3 u OGG; confirma que no haya errores en la consola ni
   solicitudes de red fallidas para imágenes o contenido multimedia.
 - [ ] Firefox: repite las comprobaciones de `<picture>`, vídeo, audio, consola y
   red; confirma que no haya errores en la consola ni solicitudes fallidas.
@@ -45,15 +45,11 @@ mantengan su presentación 4:3.
 - [ ] Registra cualquier problema de códec, diseño, consola o red y vuelve a
   probar después de resolverlo.
 
-> **Limitación de recursos:** Actualmente, `src/media` contiene imágenes de
-> productos WebP, `Kingston_Fury_Impact.mp4` y `Sunday_at_Seven.mp3`. No contiene
-> imágenes de respaldo JPG/PNG, vídeo WebM ni audio OGG. Hay imágenes PNG
-> originales en `raw-media/img`, pero no se añadieron a `src/media` en esta
-> implementación. Por tanto, la imagen de respaldo de `<picture>` también usa
-> WebP: los navegadores sin compatibilidad con WebP no dispondrán de una
-> alternativa en un formato clásico. Los elementos de vídeo y audio solo
-> referencian los archivos MP4/MP3 disponibles; no hay fuentes con códecs
-> alternativos.
+> **Formatos multimedia disponibles:** `src/media` contiene imágenes WebP y PNG
+> de los cuatro productos, el vídeo de Kingston en WebM y MP4, y el audio de
+> fondo en OGG y MP3. Los elementos `<picture>`, `<video>` y `<audio>` usan el
+> formato optimizado cuando está disponible y ofrecen un códec alternativo para
+> mejorar la compatibilidad entre navegadores.
 > El audio de fondo está silenciado de forma predeterminada porque los
 > navegadores suelen bloquear la reproducción automática con sonido; los
 > visitantes pueden activar el sonido o pausar la reproducción con los controles
@@ -64,6 +60,6 @@ mantengan su presentación 4:3.
 | Problema detectado | Resolución / seguimiento |
 | --- | --- |
 | Las URL de las imágenes de producto apuntaban a `src/img` en vez de `src/media/img`; el nombre del archivo de Samsung usaba `_27_pulgadas` en vez de `_27in`. | Se actualizaron las URL para que coincidan con los archivos de `src/media/img`. |
-| No hay imágenes de respaldo en formatos clásicos ni codificaciones alternativas de vídeo/audio. | Se limitaron las referencias a los archivos existentes. Añade otros formatos si se requiere compatibilidad con imágenes de respaldo clásicas o con más códecs. |
+| Añadir compatibilidad clásica y alternativa para imágenes, vídeo y audio. | Se añadieron PNG como respaldo de `<picture>`, WebM como alternativa al vídeo MP4 y OGG como alternativa al audio MP3. |
 | Las políticas del navegador pueden bloquear la reproducción automática del audio con sonido. | El audio comienza silenciado y ofrece controles para activar el sonido o pausar la reproducción. |
 | Problemas de diseño o códecs durante las pruebas en dispositivos/navegadores | _[anota el problema, la solución y el resultado de la nueva prueba]_ |
