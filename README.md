@@ -25,11 +25,17 @@ TechCore/
 ├── vite.config.js
 ├── README.md
 └── src/
-    ├── img/
-    │   ├── AMD_Ryzen_7_7800X3D.webp
-    │   ├── Kingston_Fury_Impact.webp
-    │   ├── Logitech_G502_X.webp
-    │   └── Samsung_Odyssey_G5_27_pulgadas.webp
+    ├── media/
+    │   ├── audio/
+    │   │   └── Sunday_at_Seven.{mp3,ogg}
+    │   ├── img/
+    │   │   ├── AMD_Ryzen_7_7800X3D.{png,webp}
+    │   │   ├── Kingston_Fury_Impact.{png,webp}
+    │   │   ├── Logitech_G502_X.{png,webp}
+    │   │   └── Samsung_Odyssey_G5_27in.{png,webp}
+    │   ├── svg/
+    │   └── video/
+    │       └── Kingston_Fury_Impact.{mp4,webm}
     ├── js/
     │   └── main.js
     └── scss/

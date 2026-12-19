@@ -1,0 +1,47 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run dev",
+      "type": "shell",
+      "command": "npm run dev",
+      "inAgents": true
+    },
+    {
+      "label": "Build",
+      "type": "shell",
+      "command": "npm run build",
+      "inAgents": true
+    },
+    {
+      "label": "Preview",
+      "type": "shell",
+      "command": "npm run preview",
+      "inAgents": true
+    },
+    {
+      "label": "Clean dist",
+      "type": "shell",
+      "command": "npm run clean:dist",
+      "inAgents": true
+    },
+    {
+      "label": "Clean modules",
+      "type": "shell",
+      "command": "npm run clean:modules",
+      "inAgents": true
+    },
+    {
+      "label": "Clean dist and modules",
+      "type": "shell",
+      "command": "npm run clean",
+      "inAgents": true
+    },
+    {
+      "label": "Reset project",
+      "type": "shell",
+      "command": "npm run reset",
+      "inAgents": true
+    }
+  ]
+}
